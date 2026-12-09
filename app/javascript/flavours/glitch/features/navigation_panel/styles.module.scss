@@ -24,6 +24,8 @@
   &[data-scrollable='true'] {
     overscroll-behavior: contain;
   }
+
+  background-color: var(--navigation-background-color);
 }
 
 .list {
