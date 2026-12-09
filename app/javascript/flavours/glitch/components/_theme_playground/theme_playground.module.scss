@@ -6,12 +6,12 @@
   grid-template-columns: 250px 1fr;
   gap: var(--space-4);
   padding: var(--space-8);
-  font-family: Inter, sans-serif;
+  font-family: mastodon-font-sans-serif, sans-serif;
   font-size: var(--fs-16);
   line-height: var(--lh-normal);
   overflow-wrap: break-word;
   color: var(--color-text-primary);
-  background-color: var(--color-bg-desktop);
+  background-color: var(--color-bg-blend);
 
   h1 {
     @include mixins.type-heading-lg;

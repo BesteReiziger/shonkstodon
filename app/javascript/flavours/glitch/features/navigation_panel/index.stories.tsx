@@ -13,7 +13,7 @@ const meta = {
         style={{
           width: 320,
           height: 600,
-          backgroundColor: 'var(--color-bg-desktop)',
+          backgroundColor: 'var(--color-bg-blend)',
         }}
       >
         <NavigationPanel {...args} />

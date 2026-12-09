@@ -10,7 +10,7 @@
   margin-inline: calc(-1 * var(--bw-default));
   padding-top: var(--space-1);
   color: var(--color-text-primary);
-  background: var(--color-bg-desktop);
+  background: var(--color-bg-blend);
 
   @media (width < variables.$mobile-menu-breakpoint) {
     :global(.layout-single-column) & {

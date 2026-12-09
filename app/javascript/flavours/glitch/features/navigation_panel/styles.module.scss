@@ -15,7 +15,7 @@
 
   scroll-padding-top: var(--header-height);
 
-  --navigation-background-color: var(--color-bg-desktop);
+  --navigation-background-color: var(--color-bg-blend);
 
   &[data-mode='slide-out'] {
     --navigation-background-color: var(--color-bg-primary);
