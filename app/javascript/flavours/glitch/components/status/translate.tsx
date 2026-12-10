@@ -1,6 +1,6 @@
 import { FormattedMessage, useIntl } from 'react-intl';
 
-import { TranslateIcon } from '@phosphor-icons/react';
+import TranslateIcon from '@/material-icons/400-24px/translate.svg?react';
 
 import { useIdentity } from '@/flavours/glitch/identity_context';
 import { languages as preloadedLanguages } from '@/flavours/glitch/initial_state';

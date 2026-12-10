@@ -4,7 +4,7 @@ import { FormattedMessage } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import type { PolymorphicProps } from '@/types/polymorphic';
 
@@ -90,7 +90,7 @@ export const ModalTitle: React.FC<
       {onClose && (
         <IconButton
           variant='ghost'
-          icon={XIcon}
+          icon={CloseIcon}
           onClick={onClose}
           className={classes.closeButton}
         >

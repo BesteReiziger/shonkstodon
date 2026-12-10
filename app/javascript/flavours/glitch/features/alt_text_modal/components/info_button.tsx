@@ -2,7 +2,7 @@ import { useState, useCallback, useId } from 'react';
 
 import { FormattedMessage, useIntl, defineMessages } from 'react-intl';
 
-import { QuestionIcon } from '@phosphor-icons/react';
+import QuestionMarkIcon from '@/material-icons/400-24px/question_mark.svg?react';
 
 import { IconButton } from '@/flavours/glitch/components/button';
 import { Popover } from '@/flavours/glitch/components/popover';
@@ -29,7 +29,7 @@ export const InfoButton: React.FC = () => {
       <IconButton
         ref={setTrigger}
         onClick={handleClick}
-        icon={QuestionIcon}
+        icon={QuestionMarkIcon}
         size='sm'
         aria-expanded={open}
         aria-controls={accessibilityId}

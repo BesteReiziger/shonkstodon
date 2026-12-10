@@ -2,7 +2,8 @@ import { useCallback, useRef } from 'react';
 
 import { defineMessages, useIntl } from 'react-intl';
 
-import { EyeSlashIcon, PlusIcon } from '@phosphor-icons/react';
+import AddIcon from '@/material-icons/400-24px/add.svg?react';
+import VisibilityOffIcon from '@/material-icons/400-24px/visibility_off.svg';
 
 import { changeComposeSpoilerText } from '@/flavours/glitch/actions/compose';
 import { TextInput } from '@/flavours/glitch/components/form_fields';
@@ -86,7 +87,7 @@ export const ComposeSensitiveField: React.FC<
       data-contents={!!sensitiveText}
       onClick={onWrapperClick}
     >
-      <Icon icon={focused || sensitive ? EyeSlashIcon : PlusIcon} />
+      <Icon icon={focused || sensitive ? VisibilityOffIcon : AddIcon} />
       <TextInput
         {...props}
         ref={inputRef}

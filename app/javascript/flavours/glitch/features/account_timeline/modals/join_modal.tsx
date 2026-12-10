@@ -3,7 +3,7 @@ import type { FC } from 'react';
 
 import { defineMessage, FormattedMessage, useIntl } from 'react-intl';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import { focusCompose, resetCompose } from '@/flavours/glitch/actions/compose';
 import { closeModal } from '@/flavours/glitch/actions/modal';
@@ -128,7 +128,7 @@ export const AccountJoinModal: FC<{
         />
 
         <IconButton
-          icon={XIcon}
+          icon={CloseIcon}
           onClick={onClose}
           className={classes.joinClose}
         >

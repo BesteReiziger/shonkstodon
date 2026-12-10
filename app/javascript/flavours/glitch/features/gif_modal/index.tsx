@@ -7,7 +7,8 @@ import type {
   OrderedSet as ImmutableOrderedSet,
 } from 'immutable';
 
-import { MagnifyingGlassIcon, XIcon } from '@phosphor-icons/react';
+import SearchIcon from '@/material-icons/400-24px/search.svg?react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import { showAlertForError } from 'flavours/glitch/actions/alerts';
 import {
@@ -151,7 +152,7 @@ export const GIFModal: React.FC<{
       <div className='gif-modal__container'>
         <header className={classes.header}>
           <IconButton
-            icon={XIcon}
+            icon={CloseIcon}
             variant='ghost'
             size='sm'
             onClick={handleClose}
@@ -163,7 +164,7 @@ export const GIFModal: React.FC<{
 
         <TextInput
           ref={searchInputRef}
-          icon={MagnifyingGlassIcon}
+          icon={SearchIcon}
           type='text'
           placeholder={intl.formatMessage(messages.search)}
           aria-label={intl.formatMessage(messages.search)}

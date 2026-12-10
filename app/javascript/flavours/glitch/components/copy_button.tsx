@@ -2,7 +2,7 @@ import { useState, useCallback } from 'react';
 
 import { defineMessages } from 'react-intl';
 
-import { CopyIcon } from '@phosphor-icons/react';
+import ContentCopyIcon from '@/material-icons/400-24px/content_copy.svg?react';
 import type { DistributedOmit } from 'type-fest';
 
 import { showAlert } from '@/flavours/glitch/actions/alerts';
@@ -65,7 +65,7 @@ export const CopyIconButton: React.FC<
     <IconButton
       {...otherProps}
       onClick={copyText}
-      icon={CopyIcon}
+      icon={ContentCopyIcon}
       variant={wasCopied ? 'solid' : otherProps.variant}
     >
       {title}

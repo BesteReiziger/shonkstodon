@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
-import { GearIcon } from '@phosphor-icons/react';
+import SettingsIcon from '@/material-icons/400-24px/settings.svg?react';
 
 import { Button } from '@/flavours/glitch/components/button';
 import { useAppDispatch } from '@/flavours/glitch/store';
@@ -53,7 +53,7 @@ const NotificationsPermissionBanner: React.FC = () => {
             icon: (
               <Icon
                 id='sliders'
-                icon={GearIcon}
+                icon={SettingsIcon}
                 aria-label={intl.formatMessage({
                   id: 'notifications.settings',
                   defaultMessage: 'Notification Settings',

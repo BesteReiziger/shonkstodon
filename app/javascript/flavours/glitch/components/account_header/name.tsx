@@ -5,10 +5,11 @@ import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
 import classNames from 'classnames';
 
+import AtIcon from '@/material-icons/400-24px/alternate_email.svg?react';
+import HelpIcon from '@/material-icons/400-24px/help.svg?react';
+import DomainIcon from '@/material-icons/400-24px/language.svg?react';
+import ContentCopyIcon from '@/material-icons/400-24px/content_copy.svg?react';
 import {
-  AtIcon,
-  CopyIcon,
-  GlobeIcon,
   QuestionIcon,
 } from '@phosphor-icons/react';
 
@@ -107,7 +108,7 @@ const InvalidAccountHelp: FC = () => {
         />
 
         <Icon
-          icon={QuestionIcon}
+          icon={HelpIcon}
           aria-label={intl.formatMessage(messages.nameInfo)}
         />
       </button>
@@ -214,7 +215,7 @@ const AccountNameHelp: FC<{
                 )}
               </li>
               <li>
-                <Icon id='domain' icon={GlobeIcon} />
+                <Icon id='domain' icon={DomainIcon} />
                 {isSelf ? (
                   <FormattedMessage
                     id='account.name.help.domain_self'
@@ -238,7 +239,7 @@ const AccountNameHelp: FC<{
               tagName='p'
             />
 
-            <CopyButton value={handle} size='sm' leadingIcon={CopyIcon}>
+            <CopyButton value={handle} size='sm' leadingIcon={ContentCopyIcon}>
               {(wasCopied) =>
                 wasCopied ? (
                   <FormattedMessage

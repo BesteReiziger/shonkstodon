@@ -5,12 +5,10 @@ import { FormattedMessage } from 'react-intl';
 
 import classNames from 'classnames';
 
-import {
-  ImageSquareIcon,
-  ChartBarHorizontalIcon,
-  WarningCircleIcon,
-  GifIcon,
-} from '@phosphor-icons/react';
+import { WarningCircleIcon } from '@phosphor-icons/react';
+import GifIcon from '@/material-icons/400-24px/gif.svg?react';
+import ImageIcon from '@/material-icons/400-24px/image.svg?react';
+import InsertChartIcon from '@/material-icons/400-24px/insert_chart.svg?react';
 
 import { addPoll, uploadCompose } from '@/flavours/glitch/actions/compose';
 import { openModal } from '@/flavours/glitch/actions/modal';
@@ -75,7 +73,7 @@ export const ComposeFooter: React.FC<{ onEmojiPick: OnEmojiPick }> = ({
 
       <IconButton
         size='sm'
-        icon={ChartBarHorizontalIcon}
+        icon={InsertChartIcon}
         disabled={hasQuote || hasPoll}
         onClick={handlePoll}
       >
@@ -182,7 +180,7 @@ const ComposeUploadButton: React.FC<{ disabled?: boolean }> = ({
     <>
       <IconButton
         size='sm'
-        icon={ImageSquareIcon}
+        icon={ImageIcon}
         disabled={disabled || disabledProp}
         loading={loading}
         onClick={handleClick}

@@ -3,7 +3,8 @@ import type { FC, ReactElement, ReactNode } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
-import { CheckIcon, XIcon } from '@phosphor-icons/react';
+import CheckIcon from '@/material-icons/400-24px/check.svg?react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import {
   authorizeFollowRequest,
@@ -85,7 +86,7 @@ const FollowRequestNote: FC<{ account: Account }> = ({ account }) => {
           />
         </Button>
 
-        <Button onClick={handleReject} leadingIcon={XIcon} size='sm'>
+        <Button onClick={handleReject} leadingIcon={CloseIcon} size='sm'>
           <FormattedMessage
             id='follow_request.reject'
             defaultMessage='Reject'

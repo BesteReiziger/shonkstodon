@@ -1,4 +1,5 @@
-import { UserPlusIcon, DotsThreeIcon } from '@phosphor-icons/react';
+import PersonAddIcon from '@/material-icons/400-24px/person_add-fill.svg?react';
+import MoreHorizIcon from '@/material-icons/400-24px/more_horiz.svg?react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import type { ColumnHeaderProps } from './index';
@@ -47,10 +48,10 @@ export const WithButtons: Story = {
     withUnreadMarker: false,
     extraButtons: (
       <>
-        <ColumnHeaderButton icon={DotsThreeIcon}>Options</ColumnHeaderButton>
+        <ColumnHeaderButton icon={MoreHorizIcon}>Options</ColumnHeaderButton>
         <ColumnHeaderButton
           showTextOnDesktop
-          icon={UserPlusIcon}
+          icon={PersonAddIcon}
           variant='solid'
           color='accent'
         >

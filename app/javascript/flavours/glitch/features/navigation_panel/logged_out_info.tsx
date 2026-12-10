@@ -4,7 +4,7 @@ import { FormattedMessage } from 'react-intl';
 
 import { Link } from 'react-router-dom';
 
-import { WarningIcon } from '@phosphor-icons/react';
+import WarningIcon from '@/material-icons/400-24px/warning.svg?react';
 
 import { openModal } from '@/flavours/glitch/actions/modal';
 import { fetchServer } from '@/flavours/glitch/actions/server';

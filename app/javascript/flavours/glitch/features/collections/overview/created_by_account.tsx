@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
-import { PlusIcon } from '@phosphor-icons/react';
+import AddIcon from '@/material-icons/400-24px/add.svg?react';
 
 import type { ButtonProps } from '@/flavours/glitch/components/button';
 import { Button } from '@/flavours/glitch/components/button';
@@ -40,7 +40,7 @@ export const NewCollectionButton: React.FC<{
     size={size}
     variant={variant}
     color='accent'
-    leadingIcon={PlusIcon}
+    leadingIcon={AddIcon}
     as='link'
     to='/collections/new'
     onClick={onClick}

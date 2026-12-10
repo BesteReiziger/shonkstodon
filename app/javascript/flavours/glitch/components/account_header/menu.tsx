@@ -4,15 +4,6 @@ import type { FC } from 'react';
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
 import {
-  DotsThreeIcon,
-  LinkIcon,
-  ProhibitIcon,
-  ShareNetworkIcon,
-  UserMinusIcon,
-  WarningOctagonIcon,
-} from '@phosphor-icons/react';
-
-import {
   followAccount,
   pinAccount,
   unblockAccount,
@@ -53,6 +44,12 @@ import {
 } from '@/flavours/glitch/permissions';
 import type { AppDispatch } from '@/flavours/glitch/store';
 import { useAppDispatch, useAppSelector } from '@/flavours/glitch/store';
+import BlockIcon from '@/material-icons/400-24px/block.svg?react';
+import LinkIcon from '@/material-icons/400-24px/link_2.svg?react';
+import PersonRemoveIcon from '@/material-icons/400-24px/person_remove.svg?react';
+import ReportIcon from '@/material-icons/400-24px/report.svg?react';
+import ShareIcon from '@/material-icons/400-24px/share.svg?react';
+import MoreHorizIcon from '@/material-icons/400-24px/more_horiz.svg?react';
 
 export const AccountMenu: FC<
   { accountId: string } & Pick<ButtonProps, 'size'>
@@ -90,7 +87,7 @@ export const AccountMenu: FC<
       <MenuTrigger
         as={IconButton}
         size={size}
-        icon={DotsThreeIcon}
+        icon={MoreHorizIcon}
         disabled={menuItems.length === 0}
       >
         <FormattedMessage
@@ -253,7 +250,7 @@ function getMenuItems({
             url: account.url,
           });
         },
-        icon: ShareNetworkIcon,
+        icon: ShareIcon,
       });
     }
     items.push({
@@ -459,7 +456,7 @@ function getMenuItems({
         );
       },
       dangerous: true,
-      icon: UserMinusIcon,
+      icon: PersonRemoveIcon,
     });
   }
 
@@ -475,7 +472,7 @@ function getMenuItems({
       }
     },
     dangerous: true,
-    icon: ProhibitIcon,
+    icon: BlockIcon,
   });
 
   if (!account.suspended) {
@@ -485,7 +482,7 @@ function getMenuItems({
         dispatch(initReport(account));
       },
       dangerous: true,
-      icon: WarningOctagonIcon,
+      icon: ReportIcon,
     });
   }
 
@@ -507,7 +504,7 @@ function getMenuItems({
         }
       },
       dangerous: true,
-      icon: ProhibitIcon,
+      icon: BlockIcon,
       iconId: 'domain-block',
     });
   }

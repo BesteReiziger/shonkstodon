@@ -14,7 +14,7 @@ import { injectIntl } from '@/flavours/glitch/components/intl';
 import Option from 'flavours/glitch/features/report/components/option';
 import { languages as preloadedLanguages } from 'flavours/glitch/initial_state';
 import { selectTimelinesByAccount } from '@/flavours/glitch/selectors/timelines';
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 const messages = defineMessages({
   close: { id: 'lightbox.close', defaultMessage: 'Close' },
@@ -106,7 +106,7 @@ class SubscribedLanguagesModal extends ImmutablePureComponent {
     return (
       <div className='modal-root__modal report-dialog-modal'>
         <div className='report-modal__target'>
-          <IconButton className='report-modal__close' icon={XIcon} onClick={onClose} variant='ghost'>{intl.formatMessage(messages.close)}</IconButton>
+          <IconButton className='report-modal__close' icon={CloseIcon} onClick={onClose} variant='ghost'>{intl.formatMessage(messages.close)}</IconButton>
           <FormattedMessage id='subscribed_languages.target' defaultMessage='Change subscribed languages for {target}' values={{ target: <strong>{acct}</strong> }} />
         </div>
 

@@ -5,7 +5,8 @@ import { FormattedMessage } from 'react-intl';
 import classNames from 'classnames';
 import { useLocation } from 'react-router';
 
-import { InfoIcon, MagnifyingGlassIcon } from '@phosphor-icons/react';
+import SearchIcon from '@/material-icons/400-24px/search.svg?react';
+import InfoIcon from '@/material-icons/400-24px/info.svg?react';
 import { animated, useSpring } from '@react-spring/web';
 import { useDrag } from '@use-gesture/react';
 
@@ -69,7 +70,7 @@ export const MobileNavigation: React.FC = () => {
                   pathname: trendsEnabled ? '/explore' : '/search',
                   state: { focusTarget: FOCUS_TARGET.SEARCH },
                 }}
-                icon={MagnifyingGlassIcon}
+                icon={SearchIcon}
                 onClick={handleSearchLinkClick}
               >
                 <FormattedMessage

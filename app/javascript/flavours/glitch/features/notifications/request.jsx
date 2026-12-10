@@ -20,7 +20,8 @@ import { SensitiveMediaContextProvider } from 'flavours/glitch/features/ui/util/
 
 import NotificationContainer from './containers/notification_container';
 import { ColumnHeader, ColumnHeaderButton } from '@/flavours/glitch/components/column_header';
-import { CheckIcon, XIcon } from '@phosphor-icons/react';
+import CheckIcon from '@/material-icons/400-24px/check.svg?react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 const messages = defineMessages({
   title: { id: 'notification_requests.notifications_from', defaultMessage: 'Notifications from {name}' },
@@ -87,7 +88,7 @@ export const NotificationRequest = ({ multiColumn, params: { id } }) => {
         title={columnTitle}
         extraButtons={
           <>
-            <ColumnHeaderButton icon={XIcon} onClick={handleDismiss}>
+            <ColumnHeaderButton icon={CloseIcon} onClick={handleDismiss}>
               {intl.formatMessage(messages.dismiss)}
             </ColumnHeaderButton>
             <ColumnHeaderButton

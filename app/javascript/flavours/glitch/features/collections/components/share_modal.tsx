@@ -4,7 +4,7 @@ import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
 import { useLocation } from 'react-router';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import { focusCompose } from '@/flavours/glitch/actions/compose';
 import type { ApiCollectionJSON } from '@/flavours/glitch/api_types/collections';
@@ -83,7 +83,7 @@ export const CollectionShareModal: React.FC<{
         </NavigationFocusTarget>
 
         <IconButton
-          icon={XIcon}
+          icon={CloseIcon}
           className={classes.closeButtonDesktop}
           onClick={onClose}
         >

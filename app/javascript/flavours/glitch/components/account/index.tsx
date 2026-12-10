@@ -4,7 +4,7 @@ import { defineMessages, useIntl, FormattedMessage } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { DotsThreeIcon } from '@phosphor-icons/react';
+import MoreHorizIcon from '@/material-icons/400-24px/more_horiz.svg?react';
 
 import { EmojiHTML } from '@/flavours/glitch/components/emoji/html';
 import {
@@ -252,7 +252,7 @@ export const Account: React.FC<AccountProps> = ({
   if (menu.length > 0 && withMenu) {
     dropdown = (
       <Menu>
-        <MenuTrigger as={IconButton} icon={DotsThreeIcon} size='sm'>
+        <MenuTrigger as={IconButton} icon={MoreHorizIcon} size='sm'>
           {intl.formatMessage(messages.more)}
         </MenuTrigger>
         <MenuList>

@@ -1,6 +1,6 @@
 import { FormattedMessage } from 'react-intl';
 
-import { DotsThreeIcon } from '@phosphor-icons/react';
+import MoreHorizIcon from '@/material-icons/400-24px/more_horiz.svg?react';
 
 import { ColumnHeaderButton } from '@/flavours/glitch/components/column_header';
 import { Menu, MenuList, MenuTrigger } from '@/flavours/glitch/components/menu';
@@ -24,7 +24,7 @@ type ColumnSettingsMenuProps = {
 export const ColumnSettingsMenu: React.FC<ColumnSettingsMenuProps> = ({
   label,
   labelPrefix,
-  icon = DotsThreeIcon,
+  icon = MoreHorizIcon,
   children,
 }) => {
   return (

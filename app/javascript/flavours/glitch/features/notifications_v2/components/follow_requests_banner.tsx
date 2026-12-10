@@ -1,6 +1,6 @@
 import { FormattedMessage } from 'react-intl';
 
-import { UserPlusIcon } from '@phosphor-icons/react';
+import PersonAddIcon from '@/material-icons/400-24px/person_add.svg?react';
 
 import { useFollowRequestsCount } from '@/flavours/glitch/features/navigation_panel/hooks';
 import { LinkBanner } from '@/flavours/glitch/features/notifications/components/filtered_notifications_banner';
@@ -22,7 +22,7 @@ export const FollowRequestsBanner: React.FC = () => {
   return (
     <LinkBanner
       to='/follow_requests'
-      icon={<UserPlusIcon size={24} />}
+      icon={<PersonAddIcon size={24} />}
       title={
         <span className={classes.titleWithDot}>
           <FormattedMessage

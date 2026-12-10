@@ -1,16 +1,14 @@
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
-import {
-  RssSimpleIcon,
-  BookmarkSimpleIcon,
-  PlusIcon,
-  InfoIcon,
-  GavelIcon,
-  ShieldStarIcon,
-  CompassIcon,
-  MagnifyingGlassIcon,
-  UserPlusIcon,
-} from '@phosphor-icons/react';
+import InfoIcon from '@/material-icons/400-24px/info.svg?react';
+import AddIcon from '@/material-icons/400-24px/add.svg?react';
+import PersonAddIcon from '@/material-icons/400-24px/person_add.svg?react';
+import SearchIcon from '@/material-icons/400-24px/search.svg?react';
+import GavelIcon from '@/material-icons/400-24px/gavel.svg?react';
+import ExploreIcon from '@/material-icons/400-24px/explore.svg?react';
+import ListAltIcon from '@/material-icons/400-24px/list_alt.svg?react';
+import ShieldIcon from '@/material-icons/400-24px/shield.svg?react';
+import BookmarkIcon from '@/material-icons/400-24px/bookmark.svg?react';
 
 import { Callout } from '@/flavours/glitch/components/callout/redesign';
 import { FOCUS_TARGET } from '@/flavours/glitch/components/navigation_focus_target';
@@ -114,7 +112,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
     });
 
   const explore = trendsEnabled ? (
-    <NavigationLink to='/explore' icon={CompassIcon}>
+    <NavigationLink to='/explore' icon={ExploreIcon}>
       <FormattedMessage id='tabs_bar.explore' defaultMessage='Explore' />
     </NavigationLink>
   ) : null;
@@ -152,7 +150,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
           <ul className={classes.list}>
             {explore}
             {publicFeeds}
-            <NavigationLink to='/bookmarks' icon={BookmarkSimpleIcon}>
+            <NavigationLink to='/bookmarks' icon={BookmarkIcon}>
               <FormattedMessage
                 id='navigation_bar.saved_posts'
                 defaultMessage='Saved Posts'
@@ -161,7 +159,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
             {followRequestsCount > 0 && (
               <NavigationLink
                 to='/follow_requests'
-                icon={UserPlusIcon}
+                icon={PersonAddIcon}
                 badgeCount={followRequestsCount}
               >
                 <FormattedMessage
@@ -180,7 +178,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
                 />
               }
             >
-              <NavigationLink key='new' to='/lists/new' icon={PlusIcon}>
+              <NavigationLink key='new' to='/lists/new' icon={AddIcon}>
                 <FormattedMessage
                   id='tabs_bar.create_custom_feed'
                   defaultMessage='Create Feed'
@@ -190,7 +188,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
                 <NavigationLink
                   key={feed.id}
                   to={`/lists/${feed.id}`}
-                  icon={RssSimpleIcon}
+                  icon={ListAltIcon}
                 >
                   {feed.title}
                 </NavigationLink>
@@ -242,7 +240,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
                 withDivider={!isAdmin}
                 as='a'
                 href='/admin/reports'
-                icon={ShieldStarIcon}
+                icon={ShieldIcon}
               >
                 <FormattedMessage
                   id='navigation_bar.moderation'
@@ -272,7 +270,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
                   pathname: '/search',
                   state: { focusTarget: FOCUS_TARGET.SEARCH },
                 }}
-                icon={MagnifyingGlassIcon}
+                icon={SearchIcon}
                 onClick={handleSearchLinkClick}
               >
                 <FormattedMessage

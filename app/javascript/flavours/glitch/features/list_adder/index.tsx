@@ -4,7 +4,8 @@ import { FormattedMessage, useIntl, defineMessages } from 'react-intl';
 
 import { isFulfilled } from '@reduxjs/toolkit';
 
-import { RssSimpleIcon, XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
+import ListAltIcon from '@/material-icons/400-24px/list_alt.svg?react';
 
 import { Toggle } from '@/flavours/glitch/components/form_fields';
 import { fetchLists } from 'flavours/glitch/actions/lists';
@@ -54,7 +55,7 @@ const ListItem: React.FC<{
   return (
     <label className='lists__item' htmlFor={uniqueId}>
       <div className='lists__item__title'>
-        <Icon id='list-ul' icon={RssSimpleIcon} />
+        <Icon id='list-ul' icon={ListAltIcon} />
         <span>{title}</span>
       </div>
 
@@ -95,7 +96,7 @@ const NewListItem: React.FC<{
   return (
     <form className='lists__item' onSubmit={handleSubmit}>
       <label className='lists__item__title'>
-        <Icon id='list-ul' icon={RssSimpleIcon} />
+        <Icon id='list-ul' icon={ListAltIcon} />
 
         <input
           type='text'
@@ -178,7 +179,7 @@ const ListAdder: React.FC<{
       <div className='dialog-modal__header'>
         <IconButton
           className='dialog-modal__header__close'
-          icon={XIcon}
+          icon={CloseIcon}
           onClick={onClose}
           size='sm'
           variant='ghost'

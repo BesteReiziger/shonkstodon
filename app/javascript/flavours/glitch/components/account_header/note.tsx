@@ -3,7 +3,7 @@ import type { FC } from 'react';
 
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
-import { PencilSimpleIcon } from '@phosphor-icons/react';
+import EditIcon from '@/material-icons/400-24px/edit.svg?react';
 
 import { fetchRelationships } from '@/flavours/glitch/actions/accounts';
 import { openModal } from '@/flavours/glitch/actions/modal';
@@ -54,7 +54,7 @@ export const AccountNote: FC<{ accountId: string }> = ({ accountId }) => {
       extraContent={
         <IconButton
           size='sm'
-          icon={PencilSimpleIcon}
+          icon={EditIcon}
           className={classes.noteEditButton}
           onClick={handleEdit}
         >

@@ -2,12 +2,10 @@ import { useCallback, useEffect } from 'react';
 
 import { useIntl, defineMessages, FormattedMessage } from 'react-intl';
 
-import {
-  CirclesFourIcon,
-  FileMagnifyingGlassIcon,
-  HashIcon,
-  UsersIcon,
-} from '@phosphor-icons/react';
+import CollectionsIcon from '@/material-icons/400-24px/category.svg?react';
+import FindInPageIcon from '@/material-icons/400-24px/find_in_page.svg?react';
+import PeopleIcon from '@/material-icons/400-24px/group.svg?react';
+import TagIcon from '@/material-icons/400-24px/tag.svg?react';
 import { Helmet } from '@unhead/react/helmet';
 
 import { Column } from '@/flavours/glitch/components/column';
@@ -141,7 +139,7 @@ export const SearchResults: React.FC<{ multiColumn: boolean }> = ({
                   key='accounts'
                   title={
                     <>
-                      <Icon id='users' icon={UsersIcon} />
+                      <Icon id='users' icon={PeopleIcon} />
                       <FormattedMessage
                         id='search_results.accounts'
                         defaultMessage='Profiles'
@@ -161,7 +159,7 @@ export const SearchResults: React.FC<{ multiColumn: boolean }> = ({
                   key='collections'
                   title={
                     <>
-                      <Icon id='collections' icon={CirclesFourIcon} />
+                      <Icon id='collections' icon={CollectionsIcon} />
                       <FormattedMessage
                         id='search_results.collections'
                         defaultMessage='Collections'
@@ -187,7 +185,7 @@ export const SearchResults: React.FC<{ multiColumn: boolean }> = ({
                   key='hashtags'
                   title={
                     <>
-                      <Icon id='hashtag' icon={HashIcon} />
+                      <Icon id='hashtag' icon={TagIcon} />
                       <FormattedMessage
                         id='search_results.hashtags'
                         defaultMessage='Hashtags'
@@ -207,7 +205,7 @@ export const SearchResults: React.FC<{ multiColumn: boolean }> = ({
                   key='statuses'
                   title={
                     <>
-                      <Icon id='quote-right' icon={FileMagnifyingGlassIcon} />
+                      <Icon id='quote-right' icon={FindInPageIcon} />
                       <FormattedMessage
                         id='search_results.statuses'
                         defaultMessage='Posts'

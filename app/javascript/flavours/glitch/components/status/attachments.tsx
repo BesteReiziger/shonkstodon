@@ -13,7 +13,7 @@ import classNames from 'classnames';
 
 import { fromJS } from 'immutable';
 
-import { EyeSlashIcon } from '@phosphor-icons/react';
+import VisibilityOffIcon from '@/material-icons/400-24px/visibility_off.svg?react';
 
 import { openModal } from '@/flavours/glitch/actions/modal';
 import type { DeployPictureInPictureCallback } from '@/flavours/glitch/actions/picture_in_picture';
@@ -388,7 +388,7 @@ const MediaAttachmentWrapper: React.FC<MediaAttachmentWrapperProps> = ({
 
         {visible && !statusHidden && (
           <IconButton
-            icon={EyeSlashIcon}
+            icon={VisibilityOffIcon}
             className={classes.gallerySpoilerButton}
             color='media'
             size='xs'

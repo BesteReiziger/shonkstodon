@@ -4,7 +4,7 @@ import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
 import { List as ImmutableList } from 'immutable';
 
-import { ArrowClockwiseIcon } from '@phosphor-icons/react';
+import RepeatIcon from '@/material-icons/400-24px/repeat.svg?react';
 import { Helmet } from '@unhead/react/helmet';
 
 import { fetchQuotes } from '@/flavours/glitch/actions/interactions_typed';
@@ -119,7 +119,7 @@ export const Quotes: React.FC<{
         withBackButton
         title={intl.formatMessage(messages.title)}
         extraButtons={
-          <ColumnHeaderButton icon={ArrowClockwiseIcon} onClick={handleRefresh}>
+          <ColumnHeaderButton icon={RepeatIcon} onClick={handleRefresh}>
             {intl.formatMessage(messages.refresh)}
           </ColumnHeaderButton>
         }

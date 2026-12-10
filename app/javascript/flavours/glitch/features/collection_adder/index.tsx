@@ -2,7 +2,7 @@ import { useCallback, useId, useState } from 'react';
 
 import { FormattedMessage, useIntl, defineMessages } from 'react-intl';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import type { ApiCollectionJSON } from '@/flavours/glitch/api_types/collections';
 import { EmptyState } from '@/flavours/glitch/components/empty_state';
@@ -133,7 +133,7 @@ export const CollectionAdder: React.FC<{
       <div className='dialog-modal__header'>
         <IconButton
           className='dialog-modal__header__close'
-          icon={XIcon}
+          icon={CloseIcon}
           onClick={onClose}
           size='sm'
           variant='ghost'

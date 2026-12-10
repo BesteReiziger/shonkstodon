@@ -24,7 +24,7 @@ import { Dropdown } from 'flavours/glitch/components/dropdown_menu';
 
 import { NotificationRequest } from './components/notification_request';
 import { ColumnHeader, ColumnHeaderButton } from '@/flavours/glitch/components/column_header';
-import { GearIcon } from '@phosphor-icons/react';
+import SettingsIcon from '@/material-icons/400-24px/settings.svg?react';
 
 const messages = defineMessages({
   title: { id: 'notification_requests.title', defaultMessage: 'Filtered notifications' },
@@ -191,7 +191,7 @@ export const NotificationRequests = ({ multiColumn }) => {
         withBackButton
         title={intl.formatMessage(messages.title)}
         extraButtons={
-          <ColumnHeaderButton icon={GearIcon} onClick={openNotificationRequestsSettings}>
+          <ColumnHeaderButton icon={SettingsIcon} onClick={openNotificationRequestsSettings}>
               <FormattedMessage
                 id='notifications.settings'
                 defaultMessage='Notification Settings'

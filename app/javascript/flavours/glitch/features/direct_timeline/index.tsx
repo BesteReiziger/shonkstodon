@@ -2,7 +2,7 @@ import { useCallback, useEffect } from 'react';
 
 import { defineMessages, useIntl, FormattedMessage } from 'react-intl';
 
-import { PlusIcon } from '@phosphor-icons/react';
+import AddIcon from '@/material-icons/400-24px/add.svg?react';
 import { Helmet } from '@unhead/react/helmet';
 
 import { Column } from '@/flavours/glitch/components/column';
@@ -119,7 +119,7 @@ const DirectTimeline: React.FC<ColumnBase> = ({ columnId, multiColumn }) => {
               showTextOnDesktop
               variant='solid'
               color='accent'
-              icon={PlusIcon}
+              icon={AddIcon}
               onClick={composeNewMessage}
             >
               <FormattedMessage id='messages.new' defaultMessage='New' />

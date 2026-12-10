@@ -4,7 +4,7 @@ import { FormattedMessage, useIntl } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import { useSelectableClick } from '@/flavours/glitch/hooks/useSelectableClick';
 
@@ -96,7 +96,7 @@ export const AltTextBadge: React.FC<{
               </h4>
 
               <IconButton
-                icon={XIcon}
+                icon={CloseIcon}
                 onClick={handleClose}
                 variant='ghost'
                 className={classes.closeButton}

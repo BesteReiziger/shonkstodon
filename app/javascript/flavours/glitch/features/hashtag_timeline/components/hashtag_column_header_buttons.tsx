@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
-import { PlusIcon } from '@phosphor-icons/react';
+import AddIcon from '@/material-icons/400-24px/add.svg?react';
 
 import { changeColumnParams } from '@/flavours/glitch/actions/columns';
 import { openModal } from '@/flavours/glitch/actions/modal';
@@ -69,7 +69,7 @@ export const HashtagColumnHeaderButtons: React.FC<{
           showTextOnDesktop
           variant='solid'
           color='accent'
-          icon={PlusIcon}
+          icon={AddIcon}
           onClick={toggleFollow}
         >
           {isMobile ? (

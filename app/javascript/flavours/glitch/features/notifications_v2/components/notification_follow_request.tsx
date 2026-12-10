@@ -2,7 +2,9 @@ import { useCallback } from 'react';
 
 import { FormattedMessage, useIntl, defineMessages } from 'react-intl';
 
-import { CheckIcon, UserPlusIcon, XIcon } from '@phosphor-icons/react';
+import CheckIcon from '@/material-icons/400-24px/check.svg?react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
+import PersonAddIcon from '@/material-icons/400-24px/person_add-fill.svg?react';
 
 import {
   authorizeFollowRequest,
@@ -63,7 +65,7 @@ export const NotificationFollowRequest: React.FC<{
       <IconButton onClick={onAuthorize} icon={CheckIcon} size='sm'>
         {intl.formatMessage(messages.authorize)}
       </IconButton>
-      <IconButton onClick={onReject} icon={XIcon} size='sm'>
+      <IconButton onClick={onReject} icon={CloseIcon} size='sm'>
         {intl.formatMessage(messages.reject)}
       </IconButton>
     </>
@@ -72,7 +74,7 @@ export const NotificationFollowRequest: React.FC<{
   return (
     <NotificationGroupWithStatus
       type='follow-request'
-      icon={UserPlusIcon}
+      icon={PersonAddIcon}
       iconId='person-add'
       accountIds={notification.sampleAccountIds}
       timestamp={notification.latest_page_notification_at}

@@ -3,7 +3,8 @@ import { useCallback, useId, useMemo, useState } from 'react';
 
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
-import { MagnifyingGlassIcon, TranslateIcon } from '@phosphor-icons/react';
+import SearchIcon from '@/material-icons/400-24px/search.svg?react';
+import TranslateIcon from '@/material-icons/400-24px/translate.svg?react';
 
 import { changeComposeLanguage } from '@/flavours/glitch/actions/compose';
 import { saveSettings } from '@/flavours/glitch/actions/settings';
@@ -133,7 +134,7 @@ export const LanguageDropdown: React.FC<{ onClose: () => void }> = ({
       value={inputValue}
       onChange={handleSearch}
       placeholder={intl.formatMessage(messages.searchPlaceholder)}
-      icon={MagnifyingGlassIcon}
+      icon={SearchIcon}
       items={languageObjects}
       renderItem={renderLanguageItem}
       onSelectItem={handleSelectLanguage}

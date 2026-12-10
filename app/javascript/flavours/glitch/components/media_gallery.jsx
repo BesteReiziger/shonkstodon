@@ -17,7 +17,7 @@ import { formatTime } from 'flavours/glitch/features/video';
 
 import { autoPlayGif, displayMedia, useBlurhash } from '../initial_state';
 import { IconButton } from './button';
-import { EyeSlashIcon } from '@phosphor-icons/react';
+import VisibilityOffIcon from '@/material-icons/400-24px/visibility_off.svg?react';
 
 const colCount = function(size) {
   return Math.max(Math.ceil(Math.sqrt(size)), 2);
@@ -357,7 +357,7 @@ class MediaGallery extends PureComponent {
         {showSpoilerButton && (
           <div className='media-gallery__actions'>
             <IconButton
-              icon={EyeSlashIcon}
+              icon={VisibilityOffIcon}
               size='xs'
               expandHitArea={3}
               variant='onMedia'

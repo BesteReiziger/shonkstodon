@@ -13,7 +13,8 @@ import { useHistory } from 'react-router-dom';
 
 import { isFulfilled } from '@reduxjs/toolkit';
 
-import { MagnifyingGlassIcon, XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
+import SearchIcon from '@/material-icons/400-24px/search.svg?react';
 
 import type { ApiSearchType } from '@/flavours/glitch/api_types/search';
 import {
@@ -621,14 +622,14 @@ export const Search: React.FC<{
 
       <Icon
         id='search'
-        icon={MagnifyingGlassIcon}
+        icon={SearchIcon}
         className={classes.searchIcon}
       />
 
       {hasCloseButton && (
         <IconButton
           key={value.length === 0 ? 'close' : 'clear'}
-          icon={XIcon}
+          icon={CloseIcon}
           onClick={handleCloseOrClear}
           size='xs'
           expandHitArea={{ default: 2, left: 0 }}
@@ -680,7 +681,7 @@ export const Search: React.FC<{
                       onMouseDown={forget}
                       type='button'
                     >
-                      <Icon id='times' icon={XIcon} />
+                      <Icon id='times' icon={CloseIcon} />
                     </button>
                   </div>
                 ))

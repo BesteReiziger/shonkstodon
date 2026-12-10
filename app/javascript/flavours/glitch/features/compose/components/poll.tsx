@@ -5,7 +5,7 @@ import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { PlusIcon } from '@phosphor-icons/react';
+import AddIcon from '@/material-icons/400-24px/add.svg?react';
 
 import {
   changePollSettings,
@@ -151,7 +151,7 @@ export const ComposePoll: React.FC = () => {
         <div className={classes.pollAddNew}>
           <Button
             variant='ghost'
-            leadingIcon={PlusIcon}
+            leadingIcon={AddIcon}
             size='sm'
             onClick={handleAdd}
           >

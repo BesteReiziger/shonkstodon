@@ -6,7 +6,7 @@ import { defineMessages, useIntl, FormattedMessage } from 'react-intl';
 import classNames from 'classnames';
 import { useHistory } from 'react-router-dom';
 
-import { DotsThreeIcon } from '@phosphor-icons/react';
+import MoreHorizIcon from '@/material-icons/400-24px/more_horiz.svg?react';
 
 import { replyComposeById } from '@/flavours/glitch/actions/compose_typed';
 import {
@@ -225,7 +225,7 @@ export const Conversation: React.FC<{
 
             <div className='status__action-bar-dropdown'>
               <Menu>
-                <MenuTrigger as={IconButton} icon={DotsThreeIcon} size='sm'>
+                <MenuTrigger as={IconButton} icon={MoreHorizIcon} size='sm'>
                   <FormattedMessage id='status.more' defaultMessage='More' />
                 </MenuTrigger>
 

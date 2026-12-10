@@ -2,7 +2,9 @@ import { useCallback } from 'react';
 
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
-import { MinusIcon, XIcon, ArrowSquareUpLeftIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
+import MinimizeIcon from '@/material-icons/400-24px/minimize.svg?react';
+import ArrowTopLeftIcon from '@/material-icons/400-24px/arrow_top_left.svg?react';
 
 import { IconButton } from '@/flavours/glitch/components/button';
 import {
@@ -91,7 +93,7 @@ export const ComposeFormHeader: React.FC<{
         <IconButton
           size='sm'
           variant='ghost'
-          icon={isMinimized ? ArrowSquareUpLeftIcon : MinusIcon}
+          icon={isMinimized ? ArrowTopLeftIcon : MinimizeIcon}
           onClick={onMinimize}
           tooltipPlacement='top'
         >
@@ -110,7 +112,7 @@ export const ComposeFormHeader: React.FC<{
       )}
 
       <IconButton
-        icon={XIcon}
+        icon={CloseIcon}
         variant='ghost'
         size='sm'
         onClick={onClose}

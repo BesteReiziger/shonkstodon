@@ -4,7 +4,7 @@ import { FormattedMessage } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { CopySimpleIcon } from '@phosphor-icons/react';
+import ContentCopyIcon from '@/material-icons/400-24px/content_copy.svg?react';
 
 import { useTimeout } from 'flavours/glitch/hooks/useTimeout';
 
@@ -81,7 +81,7 @@ export const CopyPasteText: React.FC<{ value: string }> = ({ value }) => {
         onClick={handleButtonClick}
         variant='solid'
         color='accent'
-        leadingIcon={CopySimpleIcon}
+        leadingIcon={ContentCopyIcon}
       >
         {copied ? (
           <FormattedMessage id='copypaste.copied' defaultMessage='Copied' />

@@ -2,7 +2,7 @@ import { FormattedMessage } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import { IconButton } from '@/flavours/glitch/components/button';
 import type { CollectionLockupProps } from '@/flavours/glitch/features/collections/components/collection_lockup';
@@ -21,7 +21,7 @@ export const CollectionPreviewCard: React.FC<CollectionPreviewCardProps> = ({
 }) => {
   const removeButton = onRemove && (
     <IconButton
-      icon={XIcon}
+      icon={CloseIcon}
       onClick={onRemove}
       className={classes.removeButton}
     >

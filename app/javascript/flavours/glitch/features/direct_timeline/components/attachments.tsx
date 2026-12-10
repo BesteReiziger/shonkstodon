@@ -1,6 +1,6 @@
 import { FormattedMessage } from 'react-intl';
 
-import { LinkIcon } from '@phosphor-icons/react';
+import LinkIcon from '@/material-icons/400-24px/link.svg?react';
 
 import { Icon } from '@/flavours/glitch/components/icon';
 import type { MediaAttachmentShape } from '@/flavours/glitch/models/status';

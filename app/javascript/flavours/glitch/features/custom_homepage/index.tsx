@@ -4,7 +4,8 @@ import { FormattedMessage } from 'react-intl';
 
 import { Route, Switch, useRouteMatch } from 'react-router-dom';
 
-import { SignInIcon } from '@phosphor-icons/react';
+import LoginIcon from '@/material-icons/400-24px/login.svg?react';
+
 import { Helmet } from '@unhead/react/helmet';
 
 import { fetchServer } from '@/flavours/glitch/actions/server';
@@ -45,7 +46,7 @@ export const CustomHomepage: React.FC = () => {
               href={sso_redirect ?? '/auth/sign_in'}
               data-method={sso_redirect ? 'post' : undefined}
               showTextOnDesktop
-              icon={SignInIcon}
+              icon={LoginIcon}
               variant='solid'
               color='accent'
             >

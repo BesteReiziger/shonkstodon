@@ -2,7 +2,7 @@ import { useCallback, useMemo } from 'react';
 
 import { defineMessages, useIntl } from 'react-intl';
 
-import { DotsThreeVerticalIcon } from '@phosphor-icons/react';
+import MoreVertIcon from '@/material-icons/400-24px/more_vert.svg?react';
 
 import { showAlert } from '@/flavours/glitch/actions/alerts';
 import { initBlockModal } from '@/flavours/glitch/actions/blocks';
@@ -216,7 +216,7 @@ export const CollectionMenu: React.FC<{
     <Menu>
       <MenuTrigger
         as={IconButton}
-        icon={DotsThreeVerticalIcon}
+        icon={MoreVertIcon}
         size={context === 'collection' ? 'md' : 'sm'}
         className={className}
       >

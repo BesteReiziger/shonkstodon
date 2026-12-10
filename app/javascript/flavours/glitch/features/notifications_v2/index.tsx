@@ -2,12 +2,10 @@ import { useCallback, useEffect, useMemo } from 'react';
 
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
-import {
-  ChecksIcon,
-  GearIcon,
-  NewspaperIcon,
-  TrashIcon,
-} from '@phosphor-icons/react';
+import DeleteIcon from '@/material-icons/400-24px/delete.svg?react';
+import SettingsIcon from '@/material-icons/400-24px/settings.svg?react';
+import NewsIcon from '@/material-icons/400-24px/news.svg?react';
+import DoneAllIcon from '@/material-icons/400-24px/done_all.svg?react';
 import { Helmet } from '@unhead/react/helmet';
 import { isEqual } from 'lodash';
 import { useDebouncedCallback } from 'use-debounce';
@@ -94,7 +92,7 @@ const UnreadBar: React.FC<{
           size='sm'
           color='accent'
           variant='ghost'
-          leadingIcon={ChecksIcon}
+          leadingIcon={DoneAllIcon}
           clipPadding
           onClick={onMarkAsRead}
         >
@@ -328,7 +326,7 @@ export const Notifications: React.FC<{
         withBackButton={multiColumn && !pinned && 'auto'}
         extraButtons={
           <>
-            <ColumnHeaderButton icon={GearIcon} onClick={openSettingsModal}>
+            <ColumnHeaderButton icon={SettingsIcon} onClick={openSettingsModal}>
               <FormattedMessage
                 id='notifications.open_settings'
                 defaultMessage='Open notification settings'
@@ -346,7 +344,7 @@ export const Notifications: React.FC<{
                 <>
                   <MenuItem
                     onClick={handleToggleAnnouncements}
-                    icon={NewspaperIcon}
+                    icon={NewsIcon}
                   >
                     {shouldShowAnnouncements ? (
                       <FormattedMessage
@@ -365,7 +363,7 @@ export const Notifications: React.FC<{
               )}
               <MenuItem
                 destructive
-                icon={TrashIcon}
+                icon={DeleteIcon}
                 onClick={handleClearNotifications}
               >
                 <FormattedMessage

@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 
 import { FormattedMessage, useIntl } from 'react-intl';
 
-import { EyeSlashIcon } from '@phosphor-icons/react';
+import VisibilityOffIcon from '@/material-icons/400-24px/visibility_off.svg?react';
 
 import {
   toggleStatusSpoilers,
@@ -102,7 +102,7 @@ const StatusWarningDisplay: React.FC<{
     <Callout
       className={classes.spoiler}
       aria-controls={wrapperId}
-      icon={EyeSlashIcon}
+      icon={VisibilityOffIcon}
       actions={
         <>
           <Button size='sm' onClick={onToggle}>

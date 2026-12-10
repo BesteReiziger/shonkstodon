@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import { Callout } from '@/flavours/glitch/components/callout';
 import { submitReport } from 'flavours/glitch/actions/reports';
@@ -202,7 +202,7 @@ export const ReportCollectionModal: React.FC<{
       <div className='report-modal__target'>
         <IconButton
           className='report-modal__close'
-          icon={XIcon}
+          icon={CloseIcon}
           onClick={onClose}
           variant='ghost'
         >

@@ -5,7 +5,7 @@ import { FormattedMessage } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { TrashIcon } from '@phosphor-icons/react';
+import DeleteIcon from '@/material-icons/400-24px/delete.svg?react';
 
 import type { PolymorphicProps } from '@/types/polymorphic';
 
@@ -75,7 +75,7 @@ export const Card = <As extends React.ElementType = 'div'>({
       {!hideButton && (
         <IconButton
           size='sm'
-          icon={TrashIcon}
+          icon={DeleteIcon}
           onClick={onDelete}
           color='destructive'
           className={classes.delete}

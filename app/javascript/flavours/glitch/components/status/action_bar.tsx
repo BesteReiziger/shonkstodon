@@ -5,7 +5,12 @@ import { FormattedMessage, useIntl } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { DotsThreeIcon, ShareNetworkIcon } from '@phosphor-icons/react';
+import ShareIcon from '@/material-icons/400-24px/share.svg?react';
+import MoreHorizIcon from '@/material-icons/400-24px/more_horiz.svg?react';
+import ReplyIcon from '@/material-icons/400-24px/reply.svg?react';
+import RepeatIcon from '@/material-icons/400-24px/repeat.svg?react';
+import BookmarkIcon from '@/material-icons/400-24px/bookmark.svg?react';
+import SentimentSatisfiedIcon from '@/material-icons/400-24px/sentiment_satisfied.svg?react';
 import type { EmojiData } from 'emoji-mart';
 
 import { statusInteraction } from '@/flavours/glitch/actions/interactions';
@@ -125,7 +130,7 @@ export const StatusActionBar: React.FC<StatusActionBarProps> = ({
         size='sm'
         clipPadding
         variant='ghost'
-        leadingIcon={reply.icon}
+        leadingIcon={ReplyIcon}
         onClick={reply.action}
         tooltip={{ type: 'label', text: reply.title }}
       >
@@ -162,7 +167,7 @@ export const StatusActionBar: React.FC<StatusActionBarProps> = ({
         <IconButton
           size='sm'
           variant='ghost'
-          icon={ShareNetworkIcon}
+          icon={ShareIcon}
           onClick={handleShareClick}
         >
           <FormattedMessage id='status.share' defaultMessage='Share' />
@@ -173,7 +178,7 @@ export const StatusActionBar: React.FC<StatusActionBarProps> = ({
         size='sm'
         variant='ghost'
         active={bookmark.active}
-        icon={bookmark.icon}
+        icon={BookmarkIcon}
         onClick={bookmark.action}
       >
         {bookmark.title}
@@ -247,7 +252,7 @@ const StatusReactButton: React.FC<{
           type: 'label',
           text: react.title,
         }}
-        leadingIcon={react.icon}
+        leadingIcon={SentimentSatisfiedIcon}
         ref={setTarget}
         onClick={onReact}
         aria-expanded={open}
@@ -339,7 +344,7 @@ export const StatusReblogButton: React.FC<{
           type: 'label',
           text: boost.title,
         }}
-        leadingIcon={boost.icon}
+        leadingIcon={RepeatIcon}
         disabled={boost.disabled}
         onClick={boost.action}
         className={boostSpin ? classes.boostSpin : undefined}
@@ -368,7 +373,7 @@ export const StatusReblogButton: React.FC<{
           ),
         }}
         onClick={handleShiftClick}
-        leadingIcon={boost.icon}
+        leadingIcon={RepeatIcon}
         className={boostSpin ? classes.boostSpin : undefined}
         onAnimationEnd={handleBoostAnimationEnd}
       >
@@ -378,7 +383,7 @@ export const StatusReblogButton: React.FC<{
       <MenuList placement='bottom' maxWidth={180}>
         <MenuItem
           onClick={boost.action}
-          icon={boost.icon}
+          icon={RepeatIcon}
           disabled={boost.disabled}
           description={boost.meta}
         >
@@ -432,7 +437,7 @@ const StatusActionMenu: React.FC<{
         as={IconButton}
         size='sm'
         variant='ghost'
-        icon={DotsThreeIcon}
+        icon={MoreHorizIcon}
         ref={setButtonEle}
       >
         <FormattedMessage id='status.more' defaultMessage='More' />
@@ -531,7 +536,7 @@ const QuoteHintTooltip: React.FC<{
             values={{
               icon: (
                 <Icon
-                  icon={DotsThreeIcon}
+                  icon={MoreHorizIcon}
                   aria-label={intl.formatMessage({
                     id: 'status.more',
                     defaultMessage: 'More',

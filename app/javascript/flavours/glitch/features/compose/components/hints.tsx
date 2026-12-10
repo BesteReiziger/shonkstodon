@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
-import { WarningIcon } from '@phosphor-icons/react';
+import WarningIcon from '@/material-icons/400-24px/warning.svg?react';
 
 import { changeComposeLanguage } from '@/flavours/glitch/actions/compose';
 import { saveSettings } from '@/flavours/glitch/actions/settings';

@@ -5,7 +5,7 @@ import { FormattedMessage } from 'react-intl';
 
 import type { Map, List } from 'immutable';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import { hideAnnouncements } from '@/flavours/glitch/actions/announcements';
 import { IconButton } from '@/flavours/glitch/components/button';
@@ -69,7 +69,7 @@ export const Announcements: FC = () => {
       />
 
       <IconButton
-        icon={XIcon}
+        icon={CloseIcon}
         onClick={closeAnnouncements}
         size='sm'
         variant='ghost'

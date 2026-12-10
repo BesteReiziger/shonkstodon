@@ -4,7 +4,7 @@ import { defineMessages, useIntl, FormattedMessage } from 'react-intl';
 
 import { Link } from 'react-router-dom';
 
-import { PlusIcon } from '@phosphor-icons/react';
+import AddIcon from '@/material-icons/400-24px/add.svg?react';
 import { Helmet } from '@unhead/react/helmet';
 
 import { Column } from '@/flavours/glitch/components/column';
@@ -126,7 +126,7 @@ const Lists: React.FC<{
             showTextOnDesktop
             variant='solid'
             color='accent'
-            icon={PlusIcon}
+            icon={AddIcon}
             as='link'
             to='/lists/new'
           >

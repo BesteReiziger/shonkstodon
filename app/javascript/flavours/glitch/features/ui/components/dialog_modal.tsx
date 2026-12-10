@@ -4,7 +4,7 @@ import { FormattedMessage, useIntl } from 'react-intl';
 
 import classNames from 'classnames';
 
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 
 import { Button, IconButton } from '@/flavours/glitch/components/button';
 import { NavigationFocusTarget } from '@/flavours/glitch/components/navigation_focus_target';
@@ -39,7 +39,7 @@ export const DialogModal: FC<DialogModalProps> = ({
       <div className='dialog-modal__header'>
         <IconButton
           className='dialog-modal__header__close'
-          icon={XIcon}
+          icon={CloseIcon}
           onClick={onClose}
           variant='ghost'
           size='sm'

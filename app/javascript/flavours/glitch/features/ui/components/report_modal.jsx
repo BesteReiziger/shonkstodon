@@ -20,7 +20,6 @@ import Rules from 'flavours/glitch/features/report/rules';
 import Statuses from 'flavours/glitch/features/report/statuses';
 import Thanks from 'flavours/glitch/features/report/thanks';
 import { makeGetAccount } from 'flavours/glitch/selectors';
-import { XIcon } from '@phosphor-icons/react';
 
 const messages = defineMessages({
   close: { id: 'lightbox.close', defaultMessage: 'Close' },
@@ -214,7 +213,7 @@ class ReportModal extends ImmutablePureComponent {
     return (
       <div className='modal-root__modal report-dialog-modal'>
         <div className='report-modal__target'>
-          <IconButton className='report-modal__close' icon={XIcon} onClick={onClose}  variant='ghost'>{intl.formatMessage(messages.close)}</IconButton>
+          <IconButton className='report-modal__close' icon={CloseIcon} onClick={onClose}  variant='ghost'>{intl.formatMessage(messages.close)}</IconButton>
           <FormattedMessage id='report.target' defaultMessage='Report {target}' values={{ target: <strong>{account.get('acct')}</strong> }} />
         </div>
 

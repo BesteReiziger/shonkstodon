@@ -15,7 +15,7 @@ import MediaAttachments from 'flavours/glitch/components/media_attachments';
 import { RelativeTimestamp } from 'flavours/glitch/components/relative_timestamp';
 import { EmojiHTML } from '@/flavours/glitch/components/emoji/html';
 import { CustomEmojiProvider } from '@/flavours/glitch/components/emoji/context';
-import { XIcon } from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
 import { injectIntl } from '@/flavours/glitch/components/intl';
 
 const mapStateToProps = (state, { statusId }) => ({
@@ -65,7 +65,7 @@ class CompareHistoryModal extends PureComponent {
       <div className='modal-root__modal compare-history-modal'>
         <CustomEmojiProvider emojis={currentVersion.get('emojis')}>
           <div className='report-modal__target'>
-            <IconButton className='report-modal__close' icon={XIcon} onClick={onClose}variant='ghost'>{intl.formatMessage({ id: 'lightbox.close', defaultMessage: 'Close' })}</IconButton>
+            <IconButton className='report-modal__close' icon={CloseIcon} onClick={onClose}variant='ghost'>{intl.formatMessage({ id: 'lightbox.close', defaultMessage: 'Close' })}</IconButton>
             {label}
           </div>
 

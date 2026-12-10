@@ -3,7 +3,7 @@ import type { FC } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
-import { UserIcon } from '@phosphor-icons/react';
+import PersonIcon from '@/material-icons/400-24px/person-fill.svg?react';
 
 import { fetchRelationships } from '@/flavours/glitch/actions/accounts';
 import { useAccount } from '@/flavours/glitch/hooks/useAccount';
@@ -59,7 +59,7 @@ export const AccountBadges: FC<{ accountId: string }> = ({ accountId }) => {
     } else {
       badges.push(
         <Badge
-          icon={<UserIcon />}
+          icon={<PersonIcon />}
           key={role.id}
           label={role.name}
           domain={`(${domain})`}

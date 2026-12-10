@@ -3,7 +3,9 @@ import { useCallback, useEffect } from 'react';
 import { useIntl, defineMessages } from 'react-intl';
 
 import type { Icon } from '@phosphor-icons/react';
-import { UserMinusIcon, UserPlusIcon } from '@phosphor-icons/react';
+import PersonRemoveIcon from '@/material-icons/400-24px/person_remove.svg?react';
+import PersonAddIcon from '@/material-icons/400-24px/person_add.svg?react';
+
 
 import { useIdentity } from '@/flavours/glitch/identity_context';
 import {
@@ -168,7 +170,7 @@ export function useFollowButton({
 
   if (!signedIn) {
     label = intl.formatMessage(followMessage);
-    icon = UserPlusIcon;
+    icon = PersonAddIcon;
   } else if (accountId === me) {
     label = intl.formatMessage(messages.edit_profile);
   } else if (!relationship) {
@@ -178,7 +180,7 @@ export function useFollowButton({
     disabled = false;
   } else if (relationship.following) {
     label = intl.formatMessage(messages.unfollow);
-    icon = UserMinusIcon;
+    icon = PersonRemoveIcon;
     disabled = false;
   } else if (relationship.blocking) {
     label = intl.formatMessage(messages.unblock);
@@ -188,10 +190,10 @@ export function useFollowButton({
     disabled = false;
   } else if (relationship.followed_by && !account?.locked) {
     label = intl.formatMessage(messages.followBack);
-    icon = UserPlusIcon;
+    icon = PersonAddIcon;
   } else {
     label = intl.formatMessage(followMessage);
-    icon = UserPlusIcon;
+    icon = PersonAddIcon;
   }
 
   const isMovedAndUnfollowedAccount =

@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
-import { GearIcon } from '@phosphor-icons/react';
+import SettingsIcon from '@/material-icons/400-24px/settings.svg?react';
 
 import { setComposeQuotePolicy } from '@/flavours/glitch/actions/compose_typed';
 import type { ApiQuotePolicy } from '@/flavours/glitch/api_types/quotes';
@@ -29,7 +29,7 @@ export const ComposeSettingsMenu: React.FC = () => {
   if (privacy === 'direct') {
     return (
       <Menu>
-        <MenuTrigger as={IconButton} icon={GearIcon} size='sm'>
+        <MenuTrigger as={IconButton} icon={SettingsIcon} size='sm'>
           <FormattedMessage id='compose.settings' defaultMessage='Settings' />
         </MenuTrigger>
 
@@ -42,7 +42,7 @@ export const ComposeSettingsMenu: React.FC = () => {
 
   return (
     <Menu>
-      <MenuTrigger as={IconButton} icon={GearIcon} size='sm'>
+      <MenuTrigger as={IconButton} icon={SettingsIcon} size='sm'>
         <FormattedMessage id='compose.settings' defaultMessage='Settings' />
       </MenuTrigger>
 

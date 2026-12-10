@@ -3,7 +3,7 @@ import { useCallback, useId, useState } from 'react';
 
 import { defineMessages, useIntl } from 'react-intl';
 
-import { MagnifyingGlassIcon } from '@phosphor-icons/react';
+import SearchIcon from '@/material-icons/400-24px/search.svg?react';
 
 import { Combobox } from '@/flavours/glitch/components/form_fields';
 import { ComboboxMenuItem } from '@/flavours/glitch/components/form_fields/combobox_field';
@@ -72,7 +72,7 @@ export const AccountEditTagSearch: FC = () => {
         renderItem={renderItem}
         onSelectItem={handleSelect}
         className={classes.autoComplete}
-        icon={MagnifyingGlassIcon}
+        icon={SearchIcon}
         type='search'
       />
     </>

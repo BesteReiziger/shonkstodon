@@ -1,4 +1,4 @@
-import { InfoIcon } from '@phosphor-icons/react';
+import InfoIcon from '@/material-icons/400-24px/info.svg?react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { fn } from 'storybook/test';
 

@@ -18,7 +18,6 @@ import { injectIntl } from '@/flavours/glitch/components/intl';
 import { LoadingIndicator } from '@/flavours/glitch/components/loading_indicator';
 import ScrollableList from '@/flavours/glitch/components/scrollable_list';
 import { ColumnHeader, ColumnHeaderButton } from '@/flavours/glitch/components/column_header';
-import { ArrowClockwiseIcon } from '@phosphor-icons/react';
 
 const messages = defineMessages({
   title: { id: 'status.boosts_title', defaultMessage: 'Post Boosts' },
@@ -77,7 +76,7 @@ class Reblogs extends ImmutablePureComponent {
           withBackButton
           title={intl.formatMessage(messages.title)}
           extraButtons={
-            <ColumnHeaderButton icon={ArrowClockwiseIcon} onClick={this.handleRefresh}>
+            <ColumnHeaderButton icon={RepeatIcon} onClick={this.handleRefresh}>
               {intl.formatMessage(messages.refresh)}
             </ColumnHeaderButton>
           }

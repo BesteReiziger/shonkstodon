@@ -13,7 +13,7 @@ import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 import classNames from 'classnames';
 
 import type { Placement } from '@floating-ui/react-dom';
-import { SmileyIcon } from '@phosphor-icons/react';
+import SentimentSatisfiedIcon from '@/material-icons/400-24px/sentiment_satisfied.svg?react';
 import type { EmojiData, EmojiSkin } from 'emoji-mart';
 
 import { emojiUse } from '@/flavours/glitch/actions/emojis';
@@ -82,7 +82,7 @@ export const EmojiPickerButton: React.FC<{
     <>
       <IconButton
         size={size}
-        icon={SmileyIcon}
+        icon={SentimentSatisfiedIcon}
         ref={setTarget}
         onClick={onToggle}
         aria-expanded={open}
