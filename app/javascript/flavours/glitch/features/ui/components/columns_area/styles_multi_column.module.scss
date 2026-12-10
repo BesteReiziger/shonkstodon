@@ -29,7 +29,7 @@
 }
 
 .main {
-  --multi-column-gap: var(--space-1);
+  --multi-column-gap: var(--space-3);
 
   position: relative;
   display: flex;
@@ -39,6 +39,7 @@
   padding-inline-end: var(--multi-column-gap);
   margin-inline-start: var(--sidebar-width);
   overflow-x: auto;
+  padding-left: var(--multi-column-gap);
 
   &:focus-visible {
     // Scrollable elements are made focusable by some browsers, this adds
