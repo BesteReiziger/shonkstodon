@@ -14,7 +14,8 @@ import { FormattedMessage } from 'react-intl';
 import classNames from 'classnames';
 import { useRouteMatch } from 'react-router';
 
-import { PenNibIcon, ReadCvLogoIcon } from '@phosphor-icons/react';
+import EditIcon from '@/material-icons/400-24px/edit.svg?react';
+import EditDocumentIcon from '@/material-icons/400-24px/edit_document.svg?react';
 import { isIPad } from '@react-aria/utils';
 
 import type { IconButtonProps } from '@/flavours/glitch/components/button';
@@ -197,7 +198,7 @@ export const ComposeButton: React.FC<{
     if (isMinimized) {
       return (
         <FloatingActionButton
-          icon={ReadCvLogoIcon}
+          icon={EditDocumentIcon}
           onClick={toggleMinimize}
           {...floatingButtonProps}
           hidden={false} // never hide minimized composer button
@@ -211,7 +212,7 @@ export const ComposeButton: React.FC<{
     } else if (displayState === 'hidden') {
       return (
         <FloatingActionButton
-          icon={PenNibIcon}
+          icon={EditIcon}
           onClick={handleComposerOpen}
           {...floatingButtonProps}
         >

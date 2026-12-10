@@ -2,20 +2,18 @@ import { useCallback } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
-import {
-  UserIcon,
-  GearIcon,
-  CirclesFourIcon,
-  HeartIcon,
-  BookmarkSimpleIcon,
-  UsersThreeIcon,
-  ProhibitIcon,
-  SignOutIcon,
-  BellSlashIcon,
-  HandWavingIcon,
-  SlidersHorizontalIcon,
-  UserPlusIcon,
-} from '@phosphor-icons/react';
+import PersonIcon from '@/material-icons/400-24px/person-fill.svg?react';
+import PersonAddIcon from '@/material-icons/400-24px/person_add-fill.svg?react';
+import BlockIcon from '@/material-icons/400-24px/block.svg?react';
+import LogoutIcon from '@/material-icons/400-24px/logout.svg?react';
+import SettingsIcon from '@/material-icons/400-24px/settings.svg?react';
+import NotificationsOffIcon from '@/material-icons/400-24px/notifications_off.svg?react';
+import FavoriteIcon from '@/material-icons/400-24px/favorite.svg?react';
+import BookmarkIcon from '@/material-icons/400-24px/bookmark.svg?react';
+import WavingHandIcon from '@/material-icons/400-24px/waving_hand.svg?react';
+import GroupsIcon from '@/material-icons/400-24px/groups.svg?react';
+import BookmarksIcon from '@/material-icons/400-24px/bookmarks.svg?react';
+import TuneIcon from '@/material-icons/400-24px/tune.svg?react';
 
 import { openModal } from '@/flavours/glitch/actions/modal';
 import { Avatar } from '@/flavours/glitch/components/avatar';
@@ -65,18 +63,18 @@ export const AccountMenuItems: React.FC<{
     <>
       <ProfileMenuItem />
 
-      <MenuItemLink to={accountBasePath} exact icon={UserIcon}>
+      <MenuItemLink to={accountBasePath} exact icon={PersonIcon}>
         <FormattedMessage
           id='account.view_profile'
           defaultMessage='View Profile'
         />
       </MenuItemLink>
 
-      <MenuItemLink as='a' href='/settings/preferences' icon={GearIcon}>
+      <MenuItemLink as='a' href='/settings/preferences' icon={SettingsIcon}>
         <FormattedMessage id='tabs_bar.settings' defaultMessage='Settings' />
       </MenuItemLink>
 
-      <MenuItem onClick={handleSettingsClick} icon={SlidersHorizontalIcon}>
+      <MenuItem onClick={handleSettingsClick} icon={TuneIcon}>
         <FormattedMessage
           id='navigation_bar.glitch_settings'
           defaultMessage='glitch-soc settings'
@@ -87,7 +85,7 @@ export const AccountMenuItems: React.FC<{
 
       <MenuItemLink
         to={`${accountBasePath}/collections`}
-        icon={CirclesFourIcon}
+        icon={BookmarksIcon}
       >
         <FormattedMessage
           id='navigation_bar.collections'
@@ -95,7 +93,7 @@ export const AccountMenuItems: React.FC<{
         />
       </MenuItemLink>
 
-      <MenuItemLink to='/favourites' icon={HeartIcon}>
+      <MenuItemLink to='/favourites' icon={FavoriteIcon}>
         <FormattedMessage
           id='navigation_bar.liked_posts'
           defaultMessage='Liked Posts'
@@ -104,7 +102,7 @@ export const AccountMenuItems: React.FC<{
 
       {context === 'mobile' && (
         <>
-          <MenuItemLink to='/bookmarks' icon={BookmarkSimpleIcon}>
+          <MenuItemLink to='/bookmarks' icon={BookmarkIcon}>
             <FormattedMessage
               id='navigation_bar.saved_posts'
               defaultMessage='Saved Posts'
@@ -113,7 +111,7 @@ export const AccountMenuItems: React.FC<{
           {followRequestsCount > 0 && (
             <MenuItemLink
               to='/follow_requests'
-              icon={UserPlusIcon}
+              icon={PersonAddIcon}
               trailingContent={
                 <Badge variant='accent' label={followRequestsCount} />
               }
@@ -137,25 +135,25 @@ export const AccountMenuItems: React.FC<{
           />
         }
       >
-        <MenuItemLink to={`${accountBasePath}/followers`} icon={HandWavingIcon}>
+        <MenuItemLink to={`${accountBasePath}/followers`} icon={WavingHandIcon}>
           <FormattedMessage
             id='navigation_bar.followers'
             defaultMessage='Followers'
           />
         </MenuItemLink>
 
-        <MenuItemLink to={`${accountBasePath}/following`} icon={UsersThreeIcon}>
+        <MenuItemLink to={`${accountBasePath}/following`} icon={GroupsIcon}>
           <FormattedMessage
             id='navigation_bar.following'
             defaultMessage='Following'
           />
         </MenuItemLink>
 
-        <MenuItemLink to='/mutes' icon={BellSlashIcon}>
+        <MenuItemLink to='/mutes' icon={NotificationsOffIcon}>
           <FormattedMessage id='navigation_bar.muted' defaultMessage='Muted' />
         </MenuItemLink>
 
-        <MenuItemLink to='/blocks' icon={ProhibitIcon}>
+        <MenuItemLink to='/blocks' icon={BlockIcon}>
           <FormattedMessage
             id='navigation_bar.blocked'
             defaultMessage='Blocked'
@@ -165,7 +163,7 @@ export const AccountMenuItems: React.FC<{
 
       <MenuItemDivider />
 
-      <MenuItem onClick={confirmLogout} icon={SignOutIcon}>
+      <MenuItem onClick={confirmLogout} icon={LogoutIcon}>
         <FormattedMessage
           id='navigation_bar.sign_out'
           defaultMessage='Sign Out'

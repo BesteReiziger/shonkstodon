@@ -5,7 +5,8 @@ import { FormattedMessage } from 'react-intl';
 import classNames from 'classnames';
 import { useLocation } from 'react-router';
 
-import { ArrowLeftIcon, ListIcon } from '@phosphor-icons/react';
+import ChevronLeftIcon from '@/material-icons/400-24px/chevron_left.svg?react';
+import ListAltIcon from '@/material-icons/400-24px/list_alt.svg?react';
 import type { DistributedOmit } from 'type-fest';
 
 import type { IconButtonProps } from '@/flavours/glitch/components/button';
@@ -196,7 +197,7 @@ const BackButton: React.FC = () => {
 
   return (
     <div className={classes.leftButton}>
-      <ColumnHeaderButton onClick={goBack} icon={ArrowLeftIcon}>
+      <ColumnHeaderButton onClick={goBack} icon={ChevronLeftIcon}>
         <FormattedMessage id='column_back_button.label' defaultMessage='Back' />
       </ColumnHeaderButton>
     </div>
@@ -220,7 +221,7 @@ const MobileMenuButton: React.FC = () => {
 
   return (
     <div className={classes.leftButton}>
-      <ColumnHeaderButton onClick={openMobileNavigation} icon={ListIcon}>
+      <ColumnHeaderButton onClick={openMobileNavigation} icon={ListAltIcon}>
         <FormattedMessage id='tabs_bar.menu' defaultMessage='Menu' />
       </ColumnHeaderButton>
     </div>

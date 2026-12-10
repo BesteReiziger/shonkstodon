@@ -5,12 +5,10 @@ import { FormattedMessage } from 'react-intl';
 import { useLocation } from 'react-router';
 
 import type { Placement } from '@floating-ui/react-dom';
-import {
-  BellIcon,
-  ChatCircleDotsIcon,
-  HouseIcon,
-  MagnifyingGlassIcon,
-} from '@phosphor-icons/react';
+import NotificationsIcon from '@/material-icons/400-24px/notifications.svg?react';
+import HomeIcon from '@/material-icons/400-24px/home.svg?react';
+import SearchIcon from '@/material-icons/400-24px/search.svg?react';
+import ChatIcon from '@/material-icons/400-24px/chat.svg?react';
 
 import { Avatar } from '@/flavours/glitch/components/avatar';
 import { Menu, MenuList, MenuTrigger } from '@/flavours/glitch/components/menu';
@@ -92,7 +90,7 @@ export const MiniNav: React.FC = () => {
         <li>
           <MiniNavigationLink
             as='button'
-            icon={MagnifyingGlassIcon}
+            icon={SearchIcon}
             onClick={openSearch}
             ref={searchButtonRef}
           >
@@ -118,7 +116,7 @@ export const MiniHomeLink: React.FC<
 > = ({ tooltipPlacement }) => (
   <MiniNavigationLink
     to='/home'
-    icon={HouseIcon}
+    icon={HomeIcon}
     tooltipPlacement={tooltipPlacement}
   >
     <FormattedMessage id='tabs_bar.home' defaultMessage='Home' />
@@ -130,7 +128,7 @@ export const MiniMessagesLink: React.FC<
 > = ({ tooltipPlacement }) => (
   <MiniNavigationLink
     to='/conversations'
-    icon={ChatCircleDotsIcon}
+    icon={ChatIcon}
     tooltipPlacement={tooltipPlacement}
   >
     <FormattedMessage
@@ -148,7 +146,7 @@ export const MiniNotificationsLink: React.FC<
   return (
     <MiniNavigationLink
       to='/notifications'
-      icon={BellIcon}
+      icon={NotificationsIcon}
       badgeCount={notificationsCount}
       {...props}
     >

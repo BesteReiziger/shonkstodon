@@ -5,11 +5,9 @@ import { FormattedMessage } from 'react-intl';
 import classNames from 'classnames';
 import { Link } from 'react-router-dom';
 
-import {
-  CaretLineLeftIcon,
-  CaretLineRightIcon,
-  PenNibIcon,
-} from '@phosphor-icons/react';
+import EditIcon from '@/material-icons/400-24px/edit.svg?react';
+import ChevronLeftIcon from '@/material-icons/400-24px/chevron_left.svg?react';
+import ChevronRightIcon from '@/material-icons/400-24px/chevron_right.svg?react';
 
 import { Button, IconButton } from '@/flavours/glitch/components/button';
 import { ChuckyaLogo } from '@/flavours/glitch/components/logo';
@@ -61,7 +59,7 @@ export const NavigationHeader: React.FC<{
         <LogoLockup siteName={siteName} />
         {signedIn && mode === 'static' && (
           <IconButton
-            icon={multiColumn ? CaretLineLeftIcon : CaretLineRightIcon}
+            icon={multiColumn ? ChevronLeftIcon : ChevronRightIcon}
             size='sm'
             tooltipPlacement='bottom'
             onClick={onToggleCollapsed}
@@ -81,7 +79,7 @@ export const NavigationHeader: React.FC<{
           <MiniNav />
 
           <Button
-            leadingIcon={PenNibIcon}
+            leadingIcon={EditIcon}
             onClick={openComposer}
             variant='solid'
             color='accent'

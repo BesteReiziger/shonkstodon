@@ -4,12 +4,10 @@ import { FormattedMessage, useIntl, defineMessages } from 'react-intl';
 
 import { Link } from 'react-router-dom';
 
-import {
-  CaretLeftIcon,
-  CaretRightIcon,
-  InfoIcon,
-  XIcon,
-} from '@phosphor-icons/react';
+import CloseIcon from '@/material-icons/400-24px/close.svg?react';
+import ChevronLeftIcon from '@/material-icons/400-24px/chevron_left.svg?react';
+import ChevronRightIcon from '@/material-icons/400-24px/chevron_right.svg?react';
+import InfoIcon from '@/material-icons/400-24px/info.svg?react';
 
 import { Button, IconButton } from '@/flavours/glitch/components/button';
 import { useOverflowScroll } from '@/flavours/glitch/hooks/useOverflow';
@@ -137,7 +135,7 @@ const Card: React.FC<{
   return (
     <div className='inline-follow-suggestions__body__scrollable__card'>
       <IconButton
-        icon={XIcon}
+        icon={CloseIcon}
         onClick={handleDismiss}
         className='inline-follow-suggestions__body__scrollable__card__close-button'
         size='sm'
@@ -287,7 +285,7 @@ export const InlineFollowSuggestions: React.FC<{ hidden?: boolean }> = ({
             <div className='inline-follow-suggestions__body__scroll-button left'>
               <IconButton
                 onClick={handleLeftNav}
-                icon={CaretLeftIcon}
+                icon={ChevronLeftIcon}
                 variant='solid'
                 color='accent'
               >
@@ -300,7 +298,7 @@ export const InlineFollowSuggestions: React.FC<{ hidden?: boolean }> = ({
             <div className='inline-follow-suggestions__body__scroll-button right'>
               <IconButton
                 onClick={handleRightNav}
-                icon={CaretRightIcon}
+                icon={ChevronRightIcon}
                 variant='solid'
                 color='accent'
               >

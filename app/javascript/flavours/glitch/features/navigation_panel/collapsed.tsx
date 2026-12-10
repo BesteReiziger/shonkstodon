@@ -4,19 +4,17 @@ import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
 import classNames from 'classnames';
 
-import {
-  BookmarkSimpleIcon,
-  CompassIcon,
-  CaretLineRightIcon,
-  MagnifyingGlassIcon,
-  PenNibIcon,
-  PlusIcon,
-  RssSimpleIcon,
-  ArrowUpRightIcon,
-  HashIcon,
-  CaretLineLeftIcon,
-  UserPlusIcon,
-} from '@phosphor-icons/react';
+import PersonAddIcon from '@/material-icons/400-24px/person_add.svg?react';
+import AddIcon from '@/material-icons/400-24px/add.svg?react';
+import ListAltIcon from '@/material-icons/400-24px/list_alt.svg?react';
+import EditIcon from '@/material-icons/400-24px/edit.svg?react';
+import TagIcon from '@/material-icons/400-24px/tag.svg?react';
+import ExploreIcon from '@/material-icons/400-24px/explore.svg?react';
+import SearchIcon from '@/material-icons/400-24px/search.svg?react';
+import BookmarkIcon from '@/material-icons/400-24px/bookmark.svg?react';
+import ArrowMenuOpenIcon from '@/material-icons/400-24px/arrow_menu_open.svg?react';
+import ArrowMenuCloseIcon from '@/material-icons/400-24px/arrow_menu_close.svg?react';
+import ArrowTopRightIcon from '@/material-icons/400-24px/arrow_top_right.svg?react';
 
 import { IconButton } from '@/flavours/glitch/components/button';
 import {
@@ -97,7 +95,7 @@ export const CollapsedNavigationPanel: React.FC<{
       aria-label={intl.formatMessage(messages.main)}
     >
       <IconButton
-        icon={multiColumn ? CaretLineRightIcon : CaretLineLeftIcon}
+        icon={multiColumn ? ArrowMenuOpenIcon : ArrowMenuCloseIcon}
         size='sm'
         tooltipPlacement={tooltipPlacement}
         onClick={onToggleCollapsed}
@@ -121,7 +119,7 @@ export const CollapsedNavigationPanel: React.FC<{
               state: { focusTarget: FOCUS_TARGET.SEARCH },
             }}
             onClick={handleSearchLinkClick}
-            icon={MagnifyingGlassIcon}
+            icon={SearchIcon}
             tooltipPlacement={tooltipPlacement}
           >
             <FormattedMessage id='tabs_bar.search' defaultMessage='Search' />
@@ -145,7 +143,7 @@ export const CollapsedNavigationPanel: React.FC<{
 
         <li className={classes.itemWithBottomBorder}>
           <IconButton
-            icon={PenNibIcon}
+            icon={EditIcon}
             onClick={openComposer}
             variant='solid'
             color='accent'
@@ -160,7 +158,7 @@ export const CollapsedNavigationPanel: React.FC<{
           <li>
             <MiniNavigationLink
               to='/explore'
-              icon={CompassIcon}
+              icon={ExploreIcon}
               tooltipPlacement={tooltipPlacement}
             >
               <FormattedMessage
@@ -183,7 +181,7 @@ export const CollapsedNavigationPanel: React.FC<{
         <li className={hasFollowRequests ? '' : classes.itemWithBottomBorder}>
           <MiniNavigationLink
             to='/bookmarks'
-            icon={BookmarkSimpleIcon}
+            icon={BookmarkIcon}
             tooltipPlacement={tooltipPlacement}
           >
             <FormattedMessage
@@ -196,7 +194,7 @@ export const CollapsedNavigationPanel: React.FC<{
           <li className={classes.itemWithBottomBorder}>
             <MiniNavigationLink
               to='/follow_requests'
-              icon={UserPlusIcon}
+              icon={PersonAddIcon}
               badgeCount={followRequestsCount}
               badgeType='dot'
               tooltipPlacement={tooltipPlacement}
@@ -211,7 +209,7 @@ export const CollapsedNavigationPanel: React.FC<{
 
         <li>
           <MenuSection
-            icon={RssSimpleIcon}
+            icon={ListAltIcon}
             title={
               <FormattedMessage
                 id='tabs_bar.custom_feeds'
@@ -219,7 +217,7 @@ export const CollapsedNavigationPanel: React.FC<{
               />
             }
           >
-            <MenuItemLink to='/lists/new' icon={PlusIcon}>
+            <MenuItemLink to='/lists/new' icon={AddIcon}>
               <FormattedMessage
                 id='tabs_bar.create_custom_feed'
                 defaultMessage='Create Feed'
@@ -230,14 +228,14 @@ export const CollapsedNavigationPanel: React.FC<{
               <MenuItemLink
                 key={feed.id}
                 to={`/lists/${feed.id}`}
-                icon={RssSimpleIcon}
+                icon={ListAltIcon}
               >
                 {feed.title}
               </MenuItemLink>
             ))}
 
             {customFeeds.length > MAX_MENU_ITEM_COUNT && (
-              <MenuItemLink key='view-all' to='/lists' icon={ArrowUpRightIcon}>
+              <MenuItemLink key='view-all' to='/lists' icon={ArrowTopRightIcon}>
                 <FormattedMessage
                   id='tabs_bar.followed_tags_view_all'
                   defaultMessage='View all'
@@ -250,7 +248,7 @@ export const CollapsedNavigationPanel: React.FC<{
         {followedHashtags.length > 0 && (
           <li>
             <MenuSection
-              icon={HashIcon}
+              icon={TagIcon}
               title={
                 <FormattedMessage
                   id='tabs_bar.followed_hashtags'
@@ -268,7 +266,7 @@ export const CollapsedNavigationPanel: React.FC<{
                 <MenuItemLink
                   key='view-all'
                   to='/lists'
-                  icon={ArrowUpRightIcon}
+                  icon={ArrowTopRightIcon}
                 >
                   <FormattedMessage
                     id='tabs_bar.followed_tags_view_all'

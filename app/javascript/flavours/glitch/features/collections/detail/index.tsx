@@ -5,11 +5,9 @@ import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 import { useHistory, useLocation, useParams } from 'react-router';
 import { Link } from 'react-router-dom';
 
-import {
-  QuestionIcon,
-  ShareNetworkIcon,
-  StarIcon,
-} from '@phosphor-icons/react';
+import QuestionMarkIcon from '@/material-icons/400-24px/question_mark.svg?react';
+import StarIcon from '@/material-icons/400-24px/star.svg?react';
+import ShareIcon from '@/material-icons/400-24px/share.svg?react';
 import { Helmet } from '@unhead/react/helmet';
 
 import { Column } from '@/flavours/glitch/components/column';
@@ -123,7 +121,7 @@ export const PendingNote: React.FC = () => {
   return (
     <Callout
       variant='subtle'
-      icon={QuestionIcon}
+      icon={QuestionMarkIcon}
       title={
         <FormattedMessage
           id='collections.pending_accounts.title'
@@ -219,7 +217,7 @@ const CollectionHeader: React.FC<{
           <AuthorNote id={account_id} />
         </div>
         <div className={classes.headerButtonWrapper}>
-          <IconButton icon={ShareNetworkIcon} onClick={openShareModal}>
+          <IconButton icon={ShareIcon} onClick={openShareModal}>
             {intl.formatMessage(messages.share)}
           </IconButton>
           <CollectionMenu context='collection' collection={collection} />
