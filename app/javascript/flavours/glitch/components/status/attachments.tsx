@@ -51,8 +51,9 @@ export const StatusAttachments: React.FC<{
   const attachment = status.media_attachments[0];
   if (attachment) {
     // Extra div wrapper for issue in Chromium browsers where flexbox overrides the aspect ratio.
+    // apply padding on that div, properly apply that to MediaAttachments if it becomes redundant ofc
     return (
-      <div>
+      <div style={{ ['padding-bottom']: 'var(--space-2)' } as React.CSSProperties}>
         <MediaAttachments
           statusId={statusId}
           accountId={status.account.id}

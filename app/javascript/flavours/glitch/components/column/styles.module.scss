@@ -21,9 +21,9 @@
     --available-width: calc(100% - var(--multi-column-gap));
 
     width: clamp(
-      360px,
+      420px,
       (var(--available-width) / 4 - var(--multi-column-gap)),
-      400px
+      460px
     );
     background: var(--color-bg-primary);
     border-inline: var(--border-column);
